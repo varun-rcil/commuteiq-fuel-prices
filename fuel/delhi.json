@@ -1,0 +1,76 @@
+{
+  "city": "Delhi",
+  "petrol": 102.12,
+  "diesel": 95.2,
+  "cng": 86.98,
+  "electricPerKwh": null,
+  "date": "2026-12-30",
+  "source": "public-price-pages",
+  "sources": [
+    "www.aajtak.in",
+    "www.bankbazaar.com",
+    "www.goodreturns.in"
+  ],
+  "confidence": {
+    "petrol": "high",
+    "diesel": "high",
+    "cng": "high"
+  },
+  "evidence": {
+    "petrol": [
+      {
+        "fuel": "petrol",
+        "value": 102.12,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/petrol-price-in-delhi.html"
+      },
+      {
+        "fuel": "petrol",
+        "value": 102.12,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/petrol-price-in-delhi-today"
+      },
+      {
+        "fuel": "petrol",
+        "value": 102.12,
+        "source": "www.bankbazaar.com",
+        "url": "https://www.bankbazaar.com/fuel/petrol-price-delhi.html"
+      }
+    ],
+    "diesel": [
+      {
+        "fuel": "diesel",
+        "value": 95.2,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/diesel-price-in-delhi.html"
+      },
+      {
+        "fuel": "diesel",
+        "value": 95.2,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/diesel-price-in-delhi-today"
+      },
+      {
+        "fuel": "diesel",
+        "value": 95.2,
+        "source": "www.bankbazaar.com",
+        "url": "https://www.bankbazaar.com/fuel/diesel-price-delhi.html"
+      }
+    ],
+    "cng": [
+      {
+        "fuel": "cng",
+        "value": 86.98,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/cng-price-in-delhi.html"
+      },
+      {
+        "fuel": "cng",
+        "value": 86.98,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/cng-price-in-delhi-today"
+      }
+    ]
+  },
+  "publishedAt": "2026-12-30T07:43:56+00:00"
+}

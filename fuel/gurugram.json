@@ -1,0 +1,89 @@
+{
+  "city": "Gurugram",
+  "petrol": 102.97,
+  "diesel": 95.64,
+  "cng": 95.01,
+  "electricPerKwh": null,
+  "date": "2026-12-30",
+  "source": "public-price-pages",
+  "sources": [
+    "www.aajtak.in",
+    "www.cardekho.com",
+    "www.goodreturns.in",
+    "www.mypetrolprice.com"
+  ],
+  "confidence": {
+    "petrol": "high",
+    "diesel": "high",
+    "cng": "high"
+  },
+  "evidence": {
+    "petrol": [
+      {
+        "fuel": "petrol",
+        "value": 102.97,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/petrol-price-in-gurgaon.html"
+      },
+      {
+        "fuel": "petrol",
+        "value": 102.97,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/petrol-price-in-gurgaon-today"
+      },
+      {
+        "fuel": "petrol",
+        "value": 102.97,
+        "source": "www.cardekho.com",
+        "url": "https://www.cardekho.com/petrol-price-in-gurgaon-city"
+      }
+    ],
+    "diesel": [
+      {
+        "fuel": "diesel",
+        "value": 95.64,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/diesel-price-in-gurgaon.html"
+      },
+      {
+        "fuel": "diesel",
+        "value": 95.64,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/diesel-price-in-gurgaon-today"
+      },
+      {
+        "fuel": "diesel",
+        "value": 95.64,
+        "source": "www.cardekho.com",
+        "url": "https://www.cardekho.com/diesel-price-in-gurgaon-city"
+      },
+      {
+        "fuel": "diesel",
+        "value": 95.2,
+        "source": "www.mypetrolprice.com",
+        "url": "https://www.mypetrolprice.com/haryana/gurgaon/Fuel-prices-in-gurgaon/63812"
+      }
+    ],
+    "cng": [
+      {
+        "fuel": "cng",
+        "value": 95.01,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/cng-price-in-gurgaon.html"
+      },
+      {
+        "fuel": "cng",
+        "value": 92.01,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/cng-price-in-gurgaon-today"
+      },
+      {
+        "fuel": "cng",
+        "value": 95.01,
+        "source": "www.cardekho.com",
+        "url": "https://www.cardekho.com/cng-price-in-gurgaon-city"
+      }
+    ]
+  },
+  "publishedAt": "2026-12-30T07:44:05+00:00"
+}

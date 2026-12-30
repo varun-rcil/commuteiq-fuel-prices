@@ -1,0 +1,82 @@
+{
+  "city": "Noida",
+  "petrol": 101.96,
+  "diesel": 95.44,
+  "cng": 98.59,
+  "electricPerKwh": null,
+  "date": "2026-12-30",
+  "source": "public-price-pages",
+  "sources": [
+    "www.aajtak.in",
+    "www.cardekho.com",
+    "www.goodreturns.in"
+  ],
+  "confidence": {
+    "petrol": "high",
+    "diesel": "low",
+    "cng": "low"
+  },
+  "evidence": {
+    "petrol": [
+      {
+        "fuel": "petrol",
+        "value": 101.96,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/petrol-price-in-noida.html"
+      },
+      {
+        "fuel": "petrol",
+        "value": 101.96,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/petrol-price-in-noida-today"
+      },
+      {
+        "fuel": "petrol",
+        "value": 102.35,
+        "source": "www.cardekho.com",
+        "url": "https://www.cardekho.com/petrol-price-in-noida-city"
+      }
+    ],
+    "diesel": [
+      {
+        "fuel": "diesel",
+        "value": 95.44,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/diesel-price-in-noida.html"
+      },
+      {
+        "fuel": "diesel",
+        "value": 95.73,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/diesel-price-in-noida-today"
+      },
+      {
+        "fuel": "diesel",
+        "value": 95.8,
+        "source": "www.cardekho.com",
+        "url": "https://www.cardekho.com/diesel-price-in-noida-city"
+      }
+    ],
+    "cng": [
+      {
+        "fuel": "cng",
+        "value": 98.59,
+        "source": "www.goodreturns.in",
+        "url": "https://www.goodreturns.in/cng-price-in-noida.html"
+      },
+      {
+        "fuel": "cng",
+        "value": 95.59,
+        "source": "www.aajtak.in",
+        "url": "https://www.aajtak.in/fuel-price/cng-price-in-noida-today"
+      },
+      {
+        "fuel": "cng",
+        "value": 111.0,
+        "source": "www.cardekho.com",
+        "url": "https://www.cardekho.com/cng-price-in-noida-city"
+      }
+    ]
+  },
+  "publishedAt": "2026-12-30T07:44:11+00:00"
+}
