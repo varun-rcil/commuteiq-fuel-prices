@@ -1,0 +1,37 @@
+name: Publish fuel prices
+
+# India fuel prices are collected once daily from public web sources after the
+# usual morning revision. The generated JSON is the app's small, cacheable
+# data feed — no fuel-price API key is required.
+on:
+  schedule:
+    - cron: "45 1 * * *" # 07:15 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit test collector
+        run: python test_publish.py
+      - name: Collect today's prices
+        id: collect
+        run: python publish.py delhi gurugram noida
+      - name: Commit updated prices
+        # Also after a partial failure, so one city cannot block the others.
+        # Runs on other branches are for testing and publish nothing.
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && steps.collect.outcome != 'skipped' }}
+        run: |
+          git config user.name "commuteiq-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add fuel/*.json
+          git diff --cached --quiet || git commit -m "fuel prices $(date -u +%F)"
+          git pull --rebase
+          git push
