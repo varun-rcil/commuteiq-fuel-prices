@@ -2,20 +2,19 @@
   "city": "Gurugram",
   "petrol": 102.97,
   "diesel": 95.64,
-  "cng": 95.01,
+  "cng": 96.01,
   "electricPerKwh": null,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "public-price-pages",
   "sources": [
     "www.aajtak.in",
-    "www.cardekho.com",
     "www.goodreturns.in",
     "www.mypetrolprice.com"
   ],
   "confidence": {
     "petrol": "high",
     "diesel": "high",
-    "cng": "high"
+    "cng": "low"
   },
   "evidence": {
     "petrol": [
@@ -30,12 +29,6 @@
         "value": 102.97,
         "source": "www.aajtak.in",
         "url": "https://www.aajtak.in/fuel-price/petrol-price-in-gurgaon-today"
-      },
-      {
-        "fuel": "petrol",
-        "value": 102.97,
-        "source": "www.cardekho.com",
-        "url": "https://www.cardekho.com/petrol-price-in-gurgaon-city"
       }
     ],
     "diesel": [
@@ -53,12 +46,6 @@
       },
       {
         "fuel": "diesel",
-        "value": 95.64,
-        "source": "www.cardekho.com",
-        "url": "https://www.cardekho.com/diesel-price-in-gurgaon-city"
-      },
-      {
-        "fuel": "diesel",
         "value": 95.2,
         "source": "www.mypetrolprice.com",
         "url": "https://www.mypetrolprice.com/haryana/gurgaon/Fuel-prices-in-gurgaon/63812"
@@ -67,7 +54,7 @@
     "cng": [
       {
         "fuel": "cng",
-        "value": 95.01,
+        "value": 96.01,
         "source": "www.goodreturns.in",
         "url": "https://www.goodreturns.in/cng-price-in-gurgaon.html"
       },
@@ -76,14 +63,8 @@
         "value": 92.01,
         "source": "www.aajtak.in",
         "url": "https://www.aajtak.in/fuel-price/cng-price-in-gurgaon-today"
-      },
-      {
-        "fuel": "cng",
-        "value": 95.01,
-        "source": "www.cardekho.com",
-        "url": "https://www.cardekho.com/cng-price-in-gurgaon-city"
       }
     ]
   },
-  "publishedAt": "2026-12-31T08:38:42+00:00"
+  "publishedAt": "2027-01-01T08:56:41+00:00"
 }

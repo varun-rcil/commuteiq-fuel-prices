@@ -2,13 +2,12 @@
   "city": "Noida",
   "petrol": 101.96,
   "diesel": 95.44,
-  "cng": 98.59,
+  "cng": 99.59,
   "electricPerKwh": null,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "public-price-pages",
   "sources": [
     "www.aajtak.in",
-    "www.cardekho.com",
     "www.goodreturns.in"
   ],
   "confidence": {
@@ -29,12 +28,6 @@
         "value": 101.96,
         "source": "www.aajtak.in",
         "url": "https://www.aajtak.in/fuel-price/petrol-price-in-noida-today"
-      },
-      {
-        "fuel": "petrol",
-        "value": 102.35,
-        "source": "www.cardekho.com",
-        "url": "https://www.cardekho.com/petrol-price-in-noida-city"
       }
     ],
     "diesel": [
@@ -49,18 +42,12 @@
         "value": 95.73,
         "source": "www.aajtak.in",
         "url": "https://www.aajtak.in/fuel-price/diesel-price-in-noida-today"
-      },
-      {
-        "fuel": "diesel",
-        "value": 95.8,
-        "source": "www.cardekho.com",
-        "url": "https://www.cardekho.com/diesel-price-in-noida-city"
       }
     ],
     "cng": [
       {
         "fuel": "cng",
-        "value": 98.59,
+        "value": 99.59,
         "source": "www.goodreturns.in",
         "url": "https://www.goodreturns.in/cng-price-in-noida.html"
       },
@@ -69,14 +56,8 @@
         "value": 95.59,
         "source": "www.aajtak.in",
         "url": "https://www.aajtak.in/fuel-price/cng-price-in-noida-today"
-      },
-      {
-        "fuel": "cng",
-        "value": 111.0,
-        "source": "www.cardekho.com",
-        "url": "https://www.cardekho.com/cng-price-in-noida-city"
       }
     ]
   },
-  "publishedAt": "2026-12-31T08:38:50+00:00"
+  "publishedAt": "2027-01-01T08:56:51+00:00"
 }
