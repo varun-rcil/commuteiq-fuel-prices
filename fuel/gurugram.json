@@ -4,7 +4,7 @@
   "diesel": 95.64,
   "cng": 96.01,
   "electricPerKwh": null,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "public-price-pages",
   "sources": [
     "www.aajtak.in",
@@ -66,5 +66,5 @@
       }
     ]
   },
-  "publishedAt": "2027-01-01T08:56:41+00:00"
+  "publishedAt": "2027-01-02T08:33:52+00:00"
 }
